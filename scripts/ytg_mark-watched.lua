@@ -42,7 +42,7 @@ end
 
 local function auto_status()
     if current_key and watched[current_key] then
-        mp.osd_message("✓ Video bereits gesehen.", 9)
+        mp.osd_message("✓ Hallo, Stinker. Du hast dieses Video bereits gesehen.", 7)
     end
 end
 
