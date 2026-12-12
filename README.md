@@ -34,6 +34,7 @@ Meine Configs für [mpv](https://github.com/mpv-player/mpv) based on [ModernZ](h
 - `CTRL+SHIFT+O` to load a file.
 - `ALT+O` to open a direcotry.
 - `CTRL+V` to instantly load file from clipboard.
+- `Y` to check watched / unwatched status.
 - Pause on `LEFT CLICK` or `RIGHT CLICK`.
 - Auto Resume Video by default: mpv wird sich immer die Position der letzten Wiedergabe merken und man kann mpv immer einfach schließen (auto save).
 
