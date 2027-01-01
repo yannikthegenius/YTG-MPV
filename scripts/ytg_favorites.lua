@@ -1,7 +1,7 @@
 -- ytg_favorites.lua
 -- Alt+f        : aktuelle Datei zu den Favoriten hinzufügen (keine Duplikate)
--- ctrl+alt+f       : Favoritenliste als Auswahlmenue zeigen
--- Alt+Shift+f  : aktuelle Datei aus den Favoriten entfernen
+-- alt+shift+f       : Favoritenliste als Auswahlmenue zeigen
+-- ctrl+alt+f  : aktuelle Datei aus den Favoriten entfernen
 
 local input = require "mp.input"
 
@@ -44,7 +44,7 @@ local function add_favorite()
     if not p then return end
 
     if p:find("[\r\n]") then
-        mp.osd_message("Favorit: Pfad enthält Zeilenumbruch, abgelehnt, Stinker.")
+        mp.osd_message("Favorit: Oh oh, Pfad enthält Zeilenumbruch, abgelehnt, Stinker.")
         return
     end
 
@@ -72,7 +72,7 @@ local function show_favorites()
     local list = fav_path()
     local lines = read_lines(list)
     if #lines == 0 then
-        mp.osd_message("Keine Favoriten vorhanden, Stinker.")
+        mp.osd_message("Keine Favoriten vorhanden, Stinker.\nFüge eine Datei zu den Favoriten hinzu mit ALT+F.")
         return
     end
 
@@ -82,7 +82,7 @@ local function show_favorites()
     end
 
     input.select({
-        prompt = "Favoriten (" .. #lines .. "):",
+        prompt = "Your Favorites (" .. #lines .. "):",
         items = items,
         default_item = 1,
         submit = function(index)
@@ -111,11 +111,10 @@ local function remove_favorite()
     end
 
     if write_list(list, kept) then
-        mp.osd_message("Du hast die File aus deinen Favoriten entfernt, Stinker. (" .. #kept .. " übrig)")
+        mp.osd_message("Aus Favoriten entfernt, Stinker (" .. #kept .. " Favoriten übrig).")
     end
 end
 
 mp.add_key_binding("Alt+f", "save-favorite", add_favorite)
-mp.add_key_binding("Ctrl+alt+f", "show-favorites", show_favorites)
-mp.add_key_binding("Alt+Shift+f", "remove-favorite", remove_favorite)
-
+mp.add_key_binding("alt+shift+f", "show-favorites", show_favorites)
+mp.add_key_binding("ctrl+alt+f", "remove-favorite", remove_favorite)
