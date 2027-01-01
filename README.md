@@ -37,7 +37,7 @@ Meine Configs für [mpv](https://github.com/mpv-player/mpv) based on [ModernZ](h
 - `Y` to check watched / unwatched status.
 - `ALT+SHIFT+F` to see favorites (reads favorites.m3u).
 - `ALT+F` to add current file to favorites.
-- `ALT+CTRL+F` to remove current file from favorites.
+- `CTRL+ALT+F` to remove current file from favorites.
 - Pause on `LEFT CLICK` or `RIGHT CLICK`.
 - Auto Resume Video by default: mpv wird sich immer die Position der letzten Wiedergabe merken und man kann mpv immer einfach schließen (auto save).
 
