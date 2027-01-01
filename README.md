@@ -12,9 +12,10 @@ Meine Configs für [mpv](https://github.com/mpv-player/mpv) based on [ModernZ](h
 - Viele sinnvolle User Scripts.
 - Viele sinnvolle customized Keybindings.
 - MPV [OSCs](https://github.com/mpv-player/mpv/blob/master/DOCS/man/osc.rst) anzeigen über `ALT+SHIFT`:
-  - z. B. `ALT+SHIFT+A` für Audio
+  - `ALT+SHIFT+A` für Audio
   - `ALT+SHIFT+P` für Playlist
-  - oder `ALT+SHIFT+S` für Subtitles.
+  - `ALT+SHIFT+S` für Subtitles.
+  - `CTRL+ALT+SHIFT+S` für Subtitle Lines.
   - Man muss nicht zwischen den Options cyclen, sondern man kann die Options per Tastatureingabe filtern.
 
 
@@ -33,6 +34,7 @@ Meine Configs für [mpv](https://github.com/mpv-player/mpv) based on [ModernZ](h
 - `CTRL+O` for [File Browser](https://github.com/CogentRedTester/mpv-file-browser/tree/master).
 - `CTRL+SHIFT+O` to load a file.
 - `ALT+O` to open a direcotry.
+- `ALT+T` to open Terminal.
 - `CTRL+V` to instantly load file from clipboard.
 - `Y` to check watched / unwatched status.
 - `ALT+SHIFT+F` to see favorites (reads favorites.m3u).
